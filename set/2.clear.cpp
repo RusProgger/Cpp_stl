@@ -24,7 +24,7 @@ int main() {
     // локализация
     localeRus();
 
-    std::set<std::string> userName = {"Dmitrii", "Ivan", "Nikolay", "Anatoly",};
+    std::set<std::string> userName = {"Dmitrii", "Ivan", "Nikolay", "Anatoly"};
 
     // вывод имен
 
