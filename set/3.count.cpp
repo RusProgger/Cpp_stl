@@ -14,7 +14,9 @@ int main() {
         std::print("{} ", n);
     }
 
+    std::print("\n");
 
+    std::print("Count: {}", number.count(3));
 
     return 0;
 }
